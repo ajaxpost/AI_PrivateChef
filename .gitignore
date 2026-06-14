@@ -8,5 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
-.db
 .env
+
+!db/README.md
+db/*.db
+db/*.db-shm
+db/*.db-wal
